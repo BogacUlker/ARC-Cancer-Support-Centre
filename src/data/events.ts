@@ -1,0 +1,88 @@
+import { Event } from "@/types";
+
+export const events: Event[] = [
+  {
+    id: "1",
+    title: "Annual Hope Gala",
+    description:
+      "Join us for an elegant evening of hope, celebration, and fundraising. Enjoy dinner, live music, and inspiring stories from survivors.",
+    type: "fundraiser",
+    date: "2024-03-15",
+    startTime: "6:00 PM",
+    endTime: "10:00 PM",
+    location: "Grand Ballroom, Downtown Hotel",
+    isVirtual: false,
+    capacity: 300,
+    spotsLeft: 45,
+  },
+  {
+    id: "2",
+    title: "Mindfulness & Meditation Workshop",
+    description:
+      "Learn practical mindfulness techniques to manage stress and anxiety during treatment. Suitable for beginners.",
+    type: "wellness",
+    date: "2024-02-20",
+    startTime: "10:00 AM",
+    endTime: "12:00 PM",
+    location: "ARC Wellness Center",
+    isVirtual: true,
+    capacity: 30,
+    spotsLeft: 12,
+  },
+  {
+    id: "3",
+    title: "Nutrition During Treatment",
+    description:
+      "Expert dietitian shares tips on maintaining nutrition during cancer treatment. Includes Q&A and recipe booklet.",
+    type: "workshop",
+    date: "2024-02-25",
+    startTime: "2:00 PM",
+    endTime: "4:00 PM",
+    location: "ARC Community Room",
+    isVirtual: true,
+    capacity: 50,
+    spotsLeft: 23,
+  },
+  {
+    id: "4",
+    title: "Survivor Celebration Walk",
+    description:
+      "Celebrate survivorship with a community walk through the park. All fitness levels welcome. Refreshments provided.",
+    type: "community",
+    date: "2024-03-02",
+    startTime: "9:00 AM",
+    endTime: "12:00 PM",
+    location: "Sunrise Park",
+    isVirtual: false,
+    capacity: 500,
+    spotsLeft: 156,
+  },
+  {
+    id: "5",
+    title: "Art Therapy Session",
+    description:
+      "Express yourself through art in a supportive environment. No artistic experience needed—just an open heart.",
+    type: "wellness",
+    date: "2024-02-28",
+    startTime: "3:00 PM",
+    endTime: "5:00 PM",
+    location: "ARC Creative Studio",
+    isVirtual: false,
+    capacity: 15,
+    spotsLeft: 4,
+  },
+  {
+    id: "6",
+    title: "Understanding Your Treatment Options",
+    description:
+      "Oncology experts explain different treatment approaches and how to have informed conversations with your care team.",
+    type: "workshop",
+    date: "2024-03-05",
+    startTime: "6:00 PM",
+    endTime: "8:00 PM",
+    location: "Virtual Event",
+    isVirtual: true,
+    capacity: 100,
+    spotsLeft: 67,
+  },
+];

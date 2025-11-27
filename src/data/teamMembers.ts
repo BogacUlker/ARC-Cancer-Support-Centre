@@ -1,0 +1,68 @@
+import { TeamMember } from "@/types";
+
+export const teamMembers: TeamMember[] = [
+  {
+    id: "1",
+    name: "Dr. Amanda Foster",
+    role: "Executive Director",
+    title: "leadership",
+    type: "leadership",
+    bio: "Dr. Foster has led ARC for over 15 years, driven by her own experience as a cancer survivor. Her vision has transformed ARC into a beacon of hope for thousands.",
+  },
+  {
+    id: "2",
+    name: "Robert Martinez",
+    role: "Director of Programs",
+    title: "leadership",
+    type: "leadership",
+    bio: "Robert oversees all support programs and ensures every individual receives personalized, compassionate care throughout their journey.",
+  },
+  {
+    id: "3",
+    name: "Dr. Lisa Chang",
+    role: "Clinical Director",
+    title: "leadership",
+    type: "leadership",
+    bio: "A licensed psychologist specializing in oncology, Dr. Chang leads our counseling services and trains our support group facilitators.",
+  },
+  {
+    id: "4",
+    name: "James Wilson",
+    role: "Community Outreach Manager",
+    title: "staff",
+    type: "staff",
+    bio: "James connects ARC with the broader community, building partnerships with hospitals, clinics, and organizations to extend our reach.",
+  },
+  {
+    id: "5",
+    name: "Maria Santos",
+    role: "Support Group Coordinator",
+    title: "staff",
+    type: "staff",
+    bio: "A former caregiver herself, Maria coordinates all support groups and ensures each session provides a safe, nurturing environment.",
+  },
+  {
+    id: "6",
+    name: "Emily Brooks",
+    role: "Events & Volunteer Manager",
+    title: "staff",
+    type: "staff",
+    bio: "Emily orchestrates our events and manages our incredible volunteer team, bringing energy and compassion to everything she does.",
+  },
+  {
+    id: "7",
+    name: "Thomas Kim",
+    role: "Board Chair",
+    title: "board",
+    type: "board",
+    bio: "A cancer survivor and business leader, Thomas brings strategic vision and deep personal commitment to ARC's mission.",
+  },
+  {
+    id: "8",
+    name: "Dr. Patricia Howard",
+    role: "Board Member",
+    title: "board",
+    type: "board",
+    bio: "An oncologist with 25 years of experience, Dr. Howard provides invaluable medical expertise and community connections.",
+  },
+];
